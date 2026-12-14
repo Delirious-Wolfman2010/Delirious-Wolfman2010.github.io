@@ -21,8 +21,9 @@
       </div>
       <nav>
         <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#links">Links</a>
+        <a href="#featured">Featured</a>
+        <a href="#repos">All Repos</a>
+        <a href="my-language/">Docs</a>
       </nav>
     </div>
   </header>
@@ -33,8 +34,8 @@
       <p>Welcome to my personal site hosted on GitHub Pages. I build programming languages, developer tools, and open-source projects.</p>
     </section>
 
-    <section id="projects">
-      <h2>Projects</h2>
+    <section id="featured">
+      <h2>Featured Projects</h2>
       <div class="grid">
         <div class="card">
           <div class="card-header">
@@ -42,7 +43,10 @@
             <span class="tag">Language Design</span>
           </div>
           <p>A custom programming language implementation and tooling repository.</p>
-          <a href="https://github.com/Delirious-Wolfman2010/my-language" target="_blank">Source Code &rarr;</a>
+          <div style="display: flex; gap: 1rem;">
+            <a href="my-language/">Docs &amp; Playground &rarr;</a>
+            <a href="https://github.com/Delirious-Wolfman2010/my-language" target="_blank">GitHub &rarr;</a>
+          </div>
         </div>
 
         <div class="card">
@@ -65,9 +69,11 @@
       </div>
     </section>
 
-    <section id="links">
-      <h2>Connect</h2>
-      <p>Find all my repositories and activity on <a href="https://github.com/Delirious-Wolfman2010" target="_blank">GitHub (@Delirious-Wolfman2010)</a>.</p>
+    <section id="repos">
+      <h2>Latest Public Repositories</h2>
+      <div id="dynamic-repos" class="grid">
+        <p style="color: var(--muted);">Loading repositories from GitHub...</p>
+      </div>
     </section>
   </main>
 

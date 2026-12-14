@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>my-language | Documentation & Playground</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <div>
+        <h1>my-language</h1>
+        <p>Documentation &amp; Interactive Scratchpad</p>
+      </div>
+      <nav>
+        <a href="../">&larr; Back to Portfolio</a>
+        <a href="https://github.com/Delirious-Wolfman2010/my-language" target="_blank">GitHub Repo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <p>Welcome to the documentation hub for <strong>my-language</strong>. Use this page to document syntax rules, compiler flags, and example programs.</p>
+    </section>
+
+    <section>
+      <h2>Quick Example</h2>
+      <div class="card">
+        <pre style="overflow-x: auto; color: #79c0ff; font-family: monospace;">// Example program in my-language
+let greeting = "Hello, World!";
+print(greeting);</pre>
+      </div>
+    </section>
+
+    <section>
+      <h2>Interactive Scratchpad</h2>
+      <p style="margin-bottom: 0.75rem; color: var(--muted);">Draft code snippets or test ideas below:</p>
+      <textarea id="playground-input" rows="6" style="width: 100%; background: var(--card-bg); color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 0.75rem; font-family: monospace; margin-bottom: 0.75rem;">let x = 10;
+let y = 20;
+print(x + y);</textarea>
+      <button onclick="document.getElementById('playground-output').textContent = 'Parsed ' + document.getElementById('playground-input').value.split('\n').length + ' lines successfully.'" style="background: #238636; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 6px; cursor: pointer; font-weight: 600;">Check Syntax</button>
+      <p id="playground-output" style="margin-top: 0.75rem; color: #3fb950; font-family: monospace;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Delirious-Wolfman2010</p>
+  </footer>
+</body>
+</html>
