@@ -5,7 +5,7 @@ async function loadRepos() {
   if (!container) return;
 
   try {
-    const res = await fetch("https://github.com");
+    const res = await fetch("https://https://github.com/users/Delirious-Wolfman2010/repos?sort=updated&per_page=6");
     if (!res.ok) throw new Error("Failed to fetch repos");
     const repos = await res.json();
 
