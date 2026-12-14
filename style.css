@@ -2,6 +2,7 @@
   --bg: #0d1117;
   --card-bg: #161b22;
   --text: #c9d1d9;
+  --muted: #8b949e;
   --accent: #58a6ff;
   --border: #30363d;
 }
@@ -17,7 +18,7 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.6;
-  max-width: 800px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 2rem 1rem;
 }
@@ -28,13 +29,33 @@ header {
   margin-bottom: 2rem;
 }
 
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
 h1, h2, h3 {
   color: #ffffff;
   margin-bottom: 0.5rem;
 }
 
 section {
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
 }
 
 .card {
@@ -42,6 +63,29 @@ section {
   border: 1px solid var(--border);
   border-radius: 6px;
   padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-header {
+  margin-bottom: 0.5rem;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  color: var(--accent);
+  background: rgba(88, 166, 255, 0.1);
+  border: 1px solid rgba(88, 166, 255, 0.3);
+  border-radius: 12px;
+  padding: 0.1rem 0.6rem;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
 }
 
 a {
@@ -57,5 +101,5 @@ footer {
   border-top: 1px solid var(--border);
   padding-top: 1rem;
   font-size: 0.875rem;
-  color: #8b949e;
+  color: var(--muted);
 }
